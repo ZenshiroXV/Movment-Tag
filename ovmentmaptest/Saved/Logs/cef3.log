@@ -1,13 +1,7 @@
-[22120:14900:1126/191102.532:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[22120:14900:1126/191102.737:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[22120:14900:1126/191105.966:ERROR:device_event_log_impl.cc(196)] [19:11:05.960] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
-[10344:25624:1126/192046.111:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-68638BCB8090D83C38519C8D1BA95F83 will be ignored
-[24664:28964:1126/192046.195:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 143
-[3912:29944:1126/192347.690:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+[18024:5672:1128/194701.808:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[18024:5672:1128/194701.857:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[18024:5672:1128/194707.692:ERROR:device_event_log_impl.cc(196)] [19:47:07.610] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[10968:31300:1128/195347.148:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
 C:\fakepath(130,3-70): warning X3557: loop only executes for 1 iteration(s), forcing loop to unroll
 
-[32352:32564:1126/212352.709:ERROR:ffmpeg_common.cc(965)] Unsupported pixel format: -1
-[32352:13908:1126/223654.825:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 6-9CA703B098C617B5018285CA184BF31E will be ignored
-[32352:13908:1126/223654.825:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 6-9CA703B098C617B5018285CA184BF31E will be ignored
-[24664:28964:1126/223654.896:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 421
-[22120:14900:1126/223707.765:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[18024:5672:1128/204116.623:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
